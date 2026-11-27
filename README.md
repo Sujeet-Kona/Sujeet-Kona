@@ -82,14 +82,6 @@ Electronics & Communication Engineering student interested in backend developmen
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sujeet-Kona&theme=github-compact&hide_border=true" width="100%" alt="GitHub activity graph"/>
 </p>
 
-## Commit Activity
-
-<p align="left">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sujeet-Kona&theme=github-compact&hide_border=true&area=false" width="100%" alt="Commit activity graph"/>
-</p>
-
----
-
 ## Projects
 
 ### [NEXORA](https://github.com/Sujeet-Kona/NEXORA)
