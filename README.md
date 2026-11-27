@@ -22,7 +22,7 @@ Electronics & Communication Engineering student interested in backend developmen
 
 <p align="left">
   <a href="https://github.com/Sujeet-Kona"><img src="https://cdn.simpleicons.org/github/FFFFFF" height="30" alt="GitHub"/></a>&nbsp;&nbsp;
-  <a href="https://linkedin.com/in/kona-sujeet-6088b3374"><img src="https://cdn.simpleicons.org/linkedin/0A66C2" height="30" alt="LinkedIn"/></a>&nbsp;&nbsp;
+  <a href="https://linkedin.com/in/kona-sujeet-6088b3374"><img src="https://skillicons.dev/icons?i=linkedin" height="30" alt="LinkedIn"/></a>&nbsp;&nbsp;
   <a href="https://leetcode.com/u/KONA_SUJEET/"><img src="https://cdn.simpleicons.org/leetcode/FFA116" height="30" alt="LeetCode"/></a>&nbsp;&nbsp;
   <a href="https://www.codechef.com/users/real_fleck_19"><img src="https://cdn.simpleicons.org/codechef/FFFFFF" height="30" alt="CodeChef"/></a>
 </p>
@@ -58,7 +58,7 @@ Electronics & Communication Engineering student interested in backend developmen
 ### LLM Frameworks & Experiment Tracking
 <p align="left">
   <img src="https://cdn.simpleicons.org/langchain/FFFFFF" height="36" alt="LangChain"/>
-  <img src="https://cdn.simpleicons.org/langgraph/FFFFFF" height="36" alt="LangGraph"/>
+  <img src="https://cdn.simpleicons.org/langgraph/82C5FF" height="36" alt="LangGraph"/>
   <img src="https://cdn.simpleicons.org/mlflow/0194E2" height="36" alt="MLflow"/>
 </p>
 
